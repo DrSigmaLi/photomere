@@ -49,6 +49,8 @@ To be sure that the file is the right one, compare its SHA-256 with the one in t
 
 **Photos of an iPhone (HEIC)** need two parts of Windows from the Microsoft Store: *HEIF Image Extensions* and *HEVC Video Extensions*. The first page has the links when they are missing.
 
+**A new version:** close the program, unpack the new version into a folder of its own beside the old one, and open it. The first page finds your library: *Open this library*.
+
 To remove it, delete its folder. Your library stays.
 
 ## What is not right yet

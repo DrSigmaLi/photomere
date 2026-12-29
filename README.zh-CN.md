@@ -49,6 +49,8 @@
 
 **iPhone 照片（HEIC）** 需要从 Microsoft Store 装两个 Windows 组件：“HEIF Image Extensions”和“HEVC Video Extensions”。缺少时，第一页有链接。
 
+**换新版本**：关掉程序，把新版本解压到旧版本旁边的新文件夹，再打开它。第一页会找到你原来的图库，点“打开这个图库”。
+
 不想用了，删掉程序的文件夹就行，图库会留下。
 
 ## 还不完善的地方
