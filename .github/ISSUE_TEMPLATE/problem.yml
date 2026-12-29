@@ -1,0 +1,29 @@
+name: Something goes wrong
+description: A fault, a crash, or something that is not as you expected. English or Chinese.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please add no private photo, no name of a person and no path with your name in it.
+        **Is a photo missing?** Nothing is deleted for good: look into "Recently Deleted" and into the folder `deleted` of your library first, and leave the library as it is until you have an answer.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: What you did just before helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: In the program, at the end of the list at the left, "About Photomere", then "Copy the details for a question". Paste them here. After a crash, also the report from there.
+      render: text
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send it
+      options:
+        - label: There is no private photo, name or path in it.
+          required: true
