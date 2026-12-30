@@ -39,13 +39,13 @@ English and Chinese, light and dark, by keyboard and with a screen reader.
 
 Windows 11, 64 bit. It was not tried on Windows 10.
 
-1. Download `Photomere-0.1.0.zip` from [Releases](../../releases). Not "Source code": that is only this page.
+1. Download `Photomere-0.1.1.zip` from [Releases](../../releases). Not "Source code": that is only this page.
 2. Right-click the file, **Extract all**, and open `Photomere.exe` in the new folder. Nothing is installed.
 3. The first page makes a library, which is an ordinary folder, and copies the photos you choose into it. It needs as much room as the photos.
    If you close the program in the middle, it goes on at the next start. Files that could not be copied are listed under *Not added* at the left. Please keep the old folder until all is there.
 
 **Windows will warn you**, because the program is not signed yet: *More info*, then *Run anyway*. If there is no such button, Smart App Control is on and does not let it run; please do not switch that off for a preview.
-To be sure that the file is the right one, compare its SHA-256 with the one in the release: `Get-FileHash Photomere-0.1.0.zip`.
+To be sure that the file is the right one, compare its SHA-256 with the one in the release: `Get-FileHash Photomere-0.1.1.zip`.
 
 **Photos of an iPhone (HEIC)** need two parts of Windows from the Microsoft Store: *HEIF Image Extensions* and *HEVC Video Extensions*. The first page has the links when they are missing.
 
@@ -60,6 +60,8 @@ To remove it, delete its folder. Your library stays.
 - A burst is shown as single photos.
 - A large library was only tried with drawn pictures; with real photos about 600.
 - Bringing over a real Mac library, and raw files of real cameras, were not tried. Please keep the Mac library.
+- *Hide* is not safe against changes made outside the program: a hidden photo can be shown again when an earlier version of it is put back over it, or when it is edited and moved.
+- A library in OneDrive or another synchronised folder does not work well yet: photos can be missing in the list, or be downloaded.
 - New versions have to be downloaded by hand.
 - Disputed borders on the map are drawn as they are in Natural Earth.
 
