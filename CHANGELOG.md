@@ -1,5 +1,61 @@
 # Changes
 
+## 0.2.0, preview
+
+**New**
+
+- Use a photo folder where it is, without copying. Folders you add are read-only by default.
+- HEIC photos open without extensions from the Microsoft Store. Motion photos from Google and Samsung phones play.
+- Search for text in photos, by colour, and for cats and dogs.
+- Change dates and locations, rate photos, and save details to XMP files.
+- Smart albums, album folders, bursts, On This Day and memories.
+- Lock hidden photos with Windows Hello or your password.
+- Curves, levels, single colours and perspective in the editor; compare photos side by side; collages.
+- A world map is included. Online maps with streets are optional.
+- Automatic backups of albums, favourites and edits.
+- A new welcome guide, a settings page, and a window with a single top bar.
+- Check for updates from Settings.
+
+**Changed**
+
+- Removing a photo from a folder you added no longer moves the file, unless you turn off read-only.
+- Original files can be deleted from the list of removed photos, after two confirmations.
+- Hidden photos stay hidden in many more cases when they are edited, moved or renamed in another app.
+
+**Before you update**
+
+- Photos edited with the new tools appear unedited in 0.1.
+- Photos deleted in 0.1 have to be restored and removed again before their originals can be deleted.
+- Version 0.1 can’t update itself. Extract 0.2.0 next to the old version and choose *Open library*.
+
+**中文**
+
+**新功能**
+
+- 直接使用现有的照片文件夹，无需复制。添加的文件夹默认只读。
+- 无需安装 Microsoft Store 组件即可查看 HEIC 照片；支持播放谷歌和三星手机的动态照片。
+- 搜索照片中的文字，按颜色搜索，搜索猫和狗。
+- 更改日期和位置，为照片评分，并可保存到 XMP 文件。
+- 智能相册、相册文件夹、连拍、那年今日和回忆。
+- 使用 Windows Hello 或密码锁定已隐藏的照片。
+- 编辑新增曲线、色阶、单独调色和透视；并排比较；拼图。
+- 自带世界地图，可选带街道的在线地图。
+- 自动备份相册、收藏和编辑。
+- 全新的欢迎引导和设置页，窗口顶部合为一行。
+- 在“设置”中检查更新。
+
+**变化**
+
+- 从添加的文件夹中移除照片时，不再移动文件，除非你关闭只读。
+- 可以在已移除照片的列表中删除原件，需要确认两次。
+- 在其他软件中编辑、移动或重命名隐藏照片后，更多情况下会保持隐藏。
+
+**更新前请注意**
+
+- 用新工具编辑过的照片，在 0.1 中显示为未编辑。
+- 在 0.1 中删除的照片，需要先恢复再移除一次，才能删除原件。
+- 0.1 无法自动更新。请将 0.2.0 解压到旧版本旁边，打开后选择“打开图库”。
+
 ## 0.1.1, preview
 
 Repairs only. Nothing new to learn, and your library stays as it is. Please change to this version: close the program, unpack it into a folder of its own beside the old one, open it, *Open this library*.

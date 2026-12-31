@@ -1,80 +1,81 @@
 # Photomere
 
-**A native Windows photo app in the manner of Photos on the Mac: one long, calm grid, albums, a map, editing that never touches your files. Nothing leaves your computer.**
+**A native Windows photo app in the manner of Photos on the Mac: a photo grid, albums, a map and editing. Your photos stay on your computer.**
 
-[中文说明](README.zh-CN.md) · [Download](../../releases) · [Changes](CHANGELOG.md) · [Report a problem](../../issues/new/choose)
+[中文说明](README.zh-CN.md) · [Download](../../releases/latest) · [Changes](CHANGELOG.md) · [Send feedback](../../issues/new/choose)
 
-> **This is a preview for trying out.** Please try it with a copy of your photos, and keep a backup elsewhere.
+> **This is a preview.** Try it with a copy of your photos first, and keep a backup.
 
-![The grid of a library, with the years at the right edge](docs/screenshots/grid.png)
+![The photo grid](docs/screenshots/grid.png)
 
-*All pictures here were drawn by a program. None is a photograph.*
+*The pictures shown here were drawn by a program. None is a real photo.*
 
-## What it promises
-
-- **What you do to your photos can be undone**: deleting, hiding, albums, editing, titles. Ctrl + Z.
-- **Your files are never changed.** Edits are kept beside them.
-- **Nothing is deleted for good.** Deleted photos move to a folder of the library that you can open. If you need the room, you empty it yourself in File Explorer.
-- **No account, no statistics, no internet** unless you turn on a feature that needs it. Today that is one: search by what is in the photos fetches its model once (474 MB, from huggingface.co) and then works on your computer.
-
-## What it does
+## Features
 
 | | |
 |---|---|
-| Browse | years, months, all photos; zoom around the photo under the pointer; Live Photos, films, camera raw, very large pictures |
-| Time | a photo shows the clock of the place where it was taken, not of your computer |
-| Find | places in English and Chinese, dates, file names, titles, keywords; what is in the picture, when you turn that on |
-| Organise | albums that do not move files, favourites, hidden photos, duplicates |
-| Edit | light, colour, crop, turn, filters; save a copy |
-| Map | without the internet |
-| Bring over | a folder, or a Photos library of a Mac with its albums, favourites, titles and keywords |
-| Share | through Windows, with the place taken out first; print; slide show |
+| Add photos | Use an existing folder and leave photos where they are, or import them to a library. Mac photo libraries are supported |
+| Browse | Years, months, all photos; Live Photos, motion photos, videos, HEIC, camera RAW |
+| Search | Places, dates, names, keywords, colours; optionally by photo content and by text in photos |
+| Organise | Albums, smart albums, favourites, ratings, bursts, duplicates, memories |
+| Edit | Light, colour, curves, levels, crop, perspective, filters; compare side by side; collages |
+| Information | Change dates and locations, with times shown as local time where the photo was taken; optionally saved to XMP files |
+| Hide | Hide photos and lock them with Windows Hello or your password |
+| Map | A basic map is included; online maps are optional |
+| Share | Share through Windows, with the option to remove the location; print; slide shows |
 
-English and Chinese, light and dark, by keyboard and with a screen reader.
+English and Chinese, light and dark, with keyboard and screen reader support.
 
-![Filters in the editor](docs/screenshots/edit.png)
+![Editing](docs/screenshots/edit.png)
 ![The map](docs/screenshots/map.png)
 
-## Start
+## Your files and privacy
 
-Windows 11, 64 bit. It was not tried on Windows 10.
+- **Editing doesn’t change original files.** Edits are saved separately. Press Ctrl+Z to undo.
+- **Folders you add are read-only by default.** When you remove photos from Photomere, the files don’t move. If you turn off read-only, removed photos move to “Photomere deleted” in that folder.
+- **Deleting originals has to be confirmed twice.** Files go to the Recycle Bin. On drives without one they are permanently deleted, and you are told first.
+- **No account and no usage data.** These features go online only after you turn them on:
 
-1. Download `Photomere-0.1.1.zip` from [Releases](../../releases). Not "Source code": that is only this page.
-2. Right-click the file, **Extract all**, and open `Photomere.exe` in the new folder. Nothing is installed.
-3. The first page makes a library, which is an ordinary folder, and copies the photos you choose into it. It needs as much room as the photos.
-   If you close the program in the middle, it goes on at the next start. Files that could not be copied are listed under *Not added* at the left. Please keep the old folder until all is there.
+| Feature | Connects to | What is sent |
+|---|---|---|
+| Online maps | openfreemap.org | Your IP address and the area you view, to within about 2 km. If you view the place where your photos were taken, it may be possible to infer it. No photos are sent |
+| Search by photo content | huggingface.co | Your IP address. A model is downloaded once (474 MB); photos are analysed on your computer |
+| Check for updates | github.com | Your IP address |
 
-**Windows will warn you**, because the program is not signed yet: *More info*, then *Run anyway*. If there is no such button, Smart App Control is on and does not let it run; please do not switch that off for a preview.
-To be sure that the file is the right one, compare its SHA-256 with the one in the release: `Get-FileHash Photomere-0.1.1.zip`.
+## Get started
 
-**Photos of an iPhone (HEIC)** need two parts of Windows from the Microsoft Store: *HEIF Image Extensions* and *HEVC Video Extensions*. The first page has the links when they are missing.
+Requires 64-bit Windows 11.
 
-**A new version:** close the program, unpack the new version into a folder of its own beside the old one, and open it. The first page finds your library: *Open this library*.
+1. Download `Photomere-0.2.0.zip` from [Releases](../../releases/latest). Don’t download “Source code”.
+2. Right-click the file, choose **Extract All**, then open `Photomere.exe`. No installation is needed.
+3. Choose a folder. If you have no photos at hand, start with the sample photos.
 
-To remove it, delete its folder. Your library stays.
+**Windows may show a warning** because the app isn’t signed yet. Choose *More info*, then *Run anyway*. If that option is missing, Smart App Control is on and the app can’t run on this computer; please don’t turn it off for a preview.
 
-## What is not right yet
+**Updating from 0.1:** close the app, extract the new version to a new folder next to the old one, open it and choose *Open library*. Version 0.1 can’t update itself. From 0.2.0 on, you can check for updates in Settings.
 
-- Photos are **copied** into the library. Opening a folder where it lies comes later.
-- Dates and places cannot be changed in the program.
-- A burst is shown as single photos.
-- A large library was only tried with drawn pictures; with real photos about 600.
-- Bringing over a real Mac library, and raw files of real cameras, were not tried. Please keep the Mac library.
-- *Hide* is not safe against changes made outside the program: a hidden photo can be shown again when an earlier version of it is put back over it, or when it is edited and moved.
-- A library in OneDrive or another synchronised folder does not work well yet: photos can be missing in the list, or be downloaded.
-- New versions have to be downloaded by hand.
-- Disputed borders on the map are drawn as they are in Natural Earth.
+**Uninstall:** delete the app folder. Your library and photos are kept.
 
-## Tell what goes wrong
+## Known issues
 
-Open an [issue](../../issues/new/choose), in English or Chinese. **Issues are public:** please add no private photo and no name. In the program, *About Photomere* copies the details that help; they contain no name and no path. After a crash there is
-a report as well. Nothing is sent by itself.
+- Tested with about 600 real photos only. Real Mac photo libraries, Lightroom catalogs, OneDrive, removable drives and network drives haven’t been tested. Keep your original library and a backup.
+- **Don’t rely on Hide to protect sensitive photos.** In rare cases, a hidden photo that was edited, moved or copied in another app can be shown again. The lock applies only in Photomere.
+- Removing a location only affects Photomere. The original file still contains it. Choose to remove the location when you share.
+- Playing HEVC videos requires “HEVC Video Extensions” from the Microsoft Store.
+- Handwriting and vertical text often can’t be recognised.
+- Some editing tools may be slow on computers without a dedicated graphics card.
+- Disputed borders on the map are drawn as in the source data.
+
+## Feedback
+
+In the app, open Settings > Send feedback, or create an [issue](../../issues/new/choose) in English or Chinese.
+
+**Issues are public.** Please don’t include private photos, names, or paths that contain names. When you report a problem, add the text from “Copy diagnostic info” in Settings > About; it contains no photos and no paths. Photomere never sends anything by itself.
 
 ## Terms
 
-The program is free to use for yourself, as it is and without any warranty. Please pass on the link and not the file. The source code is not published, and it is not decided yet whether and under which licence it will be. The name Photomere (影忆相册)
-and the icon are not free to use for other programs. **This page is the only place it is given out.**
+Free for personal use, provided as is, without any warranty. Please share the link to this page, not the file; this page is the only place to download it. The source code is not published. The names Photomere and 影忆相册 and the icon may not be used for other programs.
 
-The work of others in it, with their licences, is listed in `licences.txt` in the folder of the program. Names of places: [GeoNames](https://www.geonames.org), CC BY 4.0. Coasts and borders: [Natural Earth](https://www.naturalearthdata.com).
+Third-party work and its licences are listed in `licences.txt` in the app folder. Place names: [GeoNames](https://www.geonames.org) (CC BY 4.0). Borders: [Natural Earth](https://www.naturalearthdata.com). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL), provided by [OpenMapTiles](https://openmaptiles.org) and [OpenFreeMap](https://openfreemap.org).
 
-Photomere has nothing to do with Apple or Microsoft. macOS and Photos are names of Apple.
+Photomere is not affiliated with Apple or Microsoft.

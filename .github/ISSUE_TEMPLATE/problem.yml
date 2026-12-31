@@ -1,29 +1,29 @@
-name: Something goes wrong
-description: A fault, a crash, or something that is not as you expected. English or Chinese.
+name: Report a problem / 报告问题
+description: A crash, or something that doesn’t work as expected. 崩溃，或与预期不符。
 labels: [problem]
 body:
   - type: markdown
     attributes:
       value: |
-        **This page is public.** Please add no private photo, no name of a person and no path with your name in it.
-        **Is a photo missing?** Nothing is deleted for good: look into "Recently Deleted" and into the folder `deleted` of your library first, and leave the library as it is until you have an answer.
+        **This page is public.** Please don’t include private photos, names, or paths that contain names.
+        **此页面是公开的。** 请不要包含私人照片、姓名或带有姓名的路径。
   - type: textarea
     id: what
     attributes:
-      label: What happened, and what did you expect?
-      description: What you did just before helps most.
+      label: What happened? / 发生了什么？
+      description: What did you do, what did you expect, and what happened instead? 你做了什么，预期是什么，实际怎样？
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Details
-      description: In the program, at the end of the list at the left, "About Photomere", then "Copy the details for a question". Paste them here. After a crash, also the report from there.
+      label: Diagnostic info / 诊断信息
+      description: Settings > About > “Copy diagnostic info”. After a crash, please add the last crash report from the same page. 在“设置”>“关于”中选择“复制诊断信息”；如果发生过崩溃，请附上同一页面的崩溃报告。
       render: text
   - type: checkboxes
     id: checked
     attributes:
-      label: Before you send it
+      label: Before you submit / 提交前
       options:
-        - label: There is no private photo, name or path in it.
+        - label: This report contains no private photos, names or paths. 不含私人照片、姓名或路径。
           required: true
